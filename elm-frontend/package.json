@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "private": true,
   "devDependencies": {
-    "@playwright/test": "^1.65.0",
+    "@playwright/test": "^1.65.2",
     "autoprefixer": "^10.6.2",
     "postcss": "^8.5.32",
     "postcss-cli": "^11.0.1",
